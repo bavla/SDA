@@ -1,2 +1,2 @@
-# clamix - Vlustering Symbolic Objects
+# clamix - Clustering Symbolic Objects
 
