@@ -1,1 +1,1 @@
-# R-Forge Clamix version 1.3
+# R-Forge clamix version 1.3
